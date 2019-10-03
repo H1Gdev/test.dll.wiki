@@ -6,6 +6,8 @@
 
 [Argument Passing and Naming Conventions](https://docs.microsoft.com/cpp/cpp/argument-passing-and-naming-conventions)
 
-* __cdecl
-* __stdcall (Win32 API)
-* __thiscall
+|Keyword||
+|----|----|
+|__cdecl|C/C++ default|
+|__stdcall |Win32 API|
+|__thiscall|Non-static member function default|
