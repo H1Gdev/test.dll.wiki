@@ -1,2 +1,0 @@
-dumpbin
-__std_call
