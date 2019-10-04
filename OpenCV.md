@@ -14,7 +14,7 @@ use **Release**.
 * Configuration Properties
 	* Debugging
 		* Environment
-			* `PATH=$(SolutionDir)packages\opencv3.redist.3.0.0.1\build\native\bin\Win32\v120\Release;%PATH%;`
+			* `PATH=$(SolutionDir)packages\opencv3.redist.3.0.0.1\build\native\bin\$(Platform)\v120\Release;%PATH%;`
 	* Linker
 		* General
 			* Additional Library Directories
