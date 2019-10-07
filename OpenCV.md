@@ -4,7 +4,7 @@
 
 ## NuGet
 * [opencv.win.native](https://www.nuget.org/packages/opencv.win.native/), [opencv.win.native.redist](https://www.nuget.org/packages/opencv.win.native.redist/)
-	* 3.2.0
+	* 3.2.0 (NuGet pre-release)
 * [opencv3.1](https://www.nuget.org/packages/opencv3.1/), [opencv3.1.redist](https://www.nuget.org/packages/opencv3.1.redist/)
 	* 3.1.0
 	* error at `cv::VideoCapture`
