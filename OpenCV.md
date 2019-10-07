@@ -3,9 +3,13 @@
 [OpenCV](https://opencv.org/)
 
 ## NuGet
-
-* [opencv3.1](https://www.nuget.org/packages/opencv3.1/) [opencv3.1.redist](https://www.nuget.org/packages/opencv3.1.redist/)
-* [opencv3](https://www.nuget.org/packages/opencv3/) [opencv3.redist](https://www.nuget.org/packages/opencv3.redist/)
+* [opencv.win.native](https://www.nuget.org/packages/opencv.win.native/), [opencv.win.native.redist](https://www.nuget.org/packages/opencv.win.native.redist/)
+	* 3.2.0
+* [opencv3.1](https://www.nuget.org/packages/opencv3.1/), [opencv3.1.redist](https://www.nuget.org/packages/opencv3.1.redist/)
+	* 3.1.0
+	* error at `cv::VideoCapture`
+* [opencv3](https://www.nuget.org/packages/opencv3/), [opencv3.redist](https://www.nuget.org/packages/opencv3.redist/)
+	* 3.0.0
 
 ### Setup
 
