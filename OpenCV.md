@@ -36,3 +36,15 @@
 		* Input
 			* Additional Dependencies
 				* Add all `*.lib` filenames.(Debug: opencv_world310d.lib, Release: opencv_world310.lib)
+
+```xml
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LocalDebuggerEnvironment>PATH=$(SolutionDir)packages\opencv3.1.redist.1.0\build\native\bin\$(Platform)\v140\$(Configuration);%PATH%;</LocalDebuggerEnvironment>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Link>
+      <AdditionalLibraryDirectories>$(SolutionDir)packages\opencv3.1.1.0\build\native\lib\$(Platform)\v140\$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>opencv_world310d.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+```
