@@ -31,7 +31,7 @@ use **Release**.
 	* Linker
 		* General
 			* Additional Library Directories
-				* `$(SolutionDir)packages\opencv3.3.0.0.1\build\native\lib\$(Platform)\v120\Release`
+				* `$(SolutionDir)packages\opencv3.1.1.0\build\native\lib\$(Platform)\v140\$(Configuration);`
 		* Input
 			* Additional Dependencies
 				* Add `*.lib` filenames.(ippicvmt.lib, opencv_bgsegm300d.lib, etc.)
