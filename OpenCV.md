@@ -2,6 +2,17 @@
 
 [OpenCV](https://opencv.org/)
 
+## Official
+
+[Releases](https://opencv.org/releases/)
+
+||Visual Studio|
+|----|----|
+|vc14|2015|
+|vc15|2017|
+
+`x86` may not exist...
+
 ## NuGet
 * [opencv.win.native](https://www.nuget.org/packages/opencv.win.native/), [opencv.win.native.redist](https://www.nuget.org/packages/opencv.win.native.redist/)
 	* 3.1.0
