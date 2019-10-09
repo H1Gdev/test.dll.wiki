@@ -23,12 +23,16 @@
 * [opencv3](https://www.nuget.org/packages/opencv3/), [opencv3.redist](https://www.nuget.org/packages/opencv3.redist/)
 	* 3.0.0
 
-### Setup
+## Setup
 
 * Configuration Properties
 	* Debugging
 		* Environment
 			* `PATH=$(SolutionDir)packages\opencv3.1.redist.1.0\build\native\bin\$(Platform)\v140\$(Configuration);%PATH%;`
+	* C/C++
+		* General
+			* Additional Include Directories
+				* `$(SolutionDir)packages\opencv\build\include` (not need if get from Nuget.)
 	* Linker
 		* General
 			* Additional Library Directories
