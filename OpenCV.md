@@ -25,9 +25,10 @@
 
 ### Setup
 
-use **Release**.
-
 * Configuration Properties
+	* Debugging
+		* Environment
+			* `PATH=$(SolutionDir)packages\opencv3.1.redist.1.0\build\native\bin\$(Platform)\v140\$(Configuration);%PATH%;`
 	* Linker
 		* General
 			* Additional Library Directories
