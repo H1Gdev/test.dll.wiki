@@ -2,6 +2,9 @@
 
 [OpenCV](https://opencv.org/)
 
+[opencv/opencv](https://github.com/opencv/opencv),
+[opencv/opencv_contrib](https://github.com/opencv/opencv_contrib)
+
 ## Characteristic
 
 * Color format is `BGR`.
