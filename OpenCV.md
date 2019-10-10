@@ -2,7 +2,13 @@
 
 [OpenCV](https://opencv.org/)
 
-## Official
+## Characteristic
+
+* Color format is `BGR`.
+
+## Environment
+
+### Official
 
 [Releases](https://opencv.org/releases/)
 
@@ -13,7 +19,7 @@
 
 `x86` may not exist...
 
-## NuGet
+### NuGet
 * [opencv.win.native](https://www.nuget.org/packages/opencv.win.native/), [opencv.win.native.redist](https://www.nuget.org/packages/opencv.win.native.redist/)
 	* 3.1.0
 	* 3.2.0 (pre-release)
@@ -23,7 +29,7 @@
 * [opencv3](https://www.nuget.org/packages/opencv3/), [opencv3.redist](https://www.nuget.org/packages/opencv3.redist/)
 	* 3.0.0
 
-## Setup
+### Setup
 
 * Configuration Properties
 	* Debugging
@@ -48,7 +54,3 @@ write to `.vcxproj` file.
     <LocalDebuggerEnvironment>PATH=$(SolutionDir)packages\opencv3.1.redist.1.0\build\native\bin\$(Platform)\v140\$(Configuration);%PATH%;</LocalDebuggerEnvironment>
   </PropertyGroup>
 ```
-
-## Characteristic
-
-* Color format is `BGR`.
