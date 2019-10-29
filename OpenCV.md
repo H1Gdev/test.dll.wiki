@@ -62,9 +62,13 @@ write to `.vcxproj` file.
 
 ### cv::Mat
 
-`CV_<depth>C<channels>`
-
 ```cpp
-// 3 x 3, bit depth unsigned char, channels 3
+// 3 x 3
+// bit depth unsigned char, channels 3
 cv::Mat matrix(3, 3, CV_8UC3);
 ```
+
+`CV_<bit depth>C<channels>`
+
+* \<bit depth> [ 8 | 16 | 32 | 64 ][ U | S | F ]
+* \<channels> [ 1 | 2 | 3 | 4 ] | (?)
