@@ -62,7 +62,7 @@ write to `.vcxproj` file.
 
 ### cv::Mat
 
-CV_<depth>C<channels>
+`CV_<depth>C<channels>`
 
 ```cpp
 // 3 x 3, bit depth unsigned char, channels 3
