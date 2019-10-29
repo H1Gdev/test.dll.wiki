@@ -58,9 +58,7 @@ write to `.vcxproj` file.
   </PropertyGroup>
 ```
 
-## Tips
-
-### cv::Mat
+## cv::Mat
 
 ```cpp
 // 3 x 3
