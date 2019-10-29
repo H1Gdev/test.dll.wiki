@@ -72,3 +72,12 @@ cv::Mat matrix(3, 3, CV_8UC3);
 
 * \<bit depth> [ 8 | 16 | 32 | 64 ][ U | S | F ]
 * \<channels> [ 1 | 2 | 3 | 4 ] | (?)
+
+```cpp
+// Zero matrix
+cv::Mat zeros = cv::Mat::zeros(3, 3, CV_8UC3);
+// Identity matrix
+cv::Mat eye = cv::Mat::eye(3, 3, CV_8UC3);
+// All ones matrix
+cv::Mat ones = cv::Mat::ones(3, 3, CV_8UC3);
+```
