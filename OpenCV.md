@@ -71,7 +71,7 @@ cv::Mat matrix(3, 3, CV_8UC3);
 `CV_<bit depth>C<channels>`
 
 * \<bit depth> [ 8 | 16 | 32 | 64 ][ U | S | F ]
-* \<channels> [ 1 | 2 | 3 | 4 ] | (?)
+* \<channels> [ 1 | 2 | 3 | 4 | (?) ]
 
 ```cpp
 // Zero matrix
