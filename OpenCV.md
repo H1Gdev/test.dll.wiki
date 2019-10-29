@@ -80,4 +80,7 @@ cv::Mat zeros = cv::Mat::zeros(3, 3, CV_8UC3);
 cv::Mat eye = cv::Mat::eye(3, 3, CV_8UC3);
 // All ones matrix
 cv::Mat ones = cv::Mat::ones(3, 3, CV_8UC3);
+
+// Inverse matrix
+cv::Mat inv = matrix.inv();
 ```
