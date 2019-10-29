@@ -57,3 +57,14 @@ write to `.vcxproj` file.
     <LocalDebuggerEnvironment>PATH=$(SolutionDir)packages\opencv3.1.redist.1.0\build\native\bin\$(Platform)\v140\$(Configuration);%PATH%;</LocalDebuggerEnvironment>
   </PropertyGroup>
 ```
+
+## Tips
+
+### cv::Mat
+
+CV_<depth>C<channels>
+
+```cpp
+// 3 x 3, bit depth unsigned char, channels 3
+cv::Mat matrix(3, 3, CV_8UC3);
+```
