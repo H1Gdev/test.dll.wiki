@@ -57,28 +57,3 @@ write to `.vcxproj` file.
     <LocalDebuggerEnvironment>PATH=$(SolutionDir)packages\opencv3.1.redist.1.0\build\native\bin\$(Platform)\v140\$(Configuration);%PATH%;</LocalDebuggerEnvironment>
   </PropertyGroup>
 ```
-
-## cv::Mat
-
-```cpp
-// 3 x 4
-// bit depth unsigned char, channels 3
-cv::Mat matrix(3, 4, CV_8UC3);
-```
-
-`CV_<bit depth>C<channels>`
-
-* \<bit depth> [ 8 | 16 | 32 | 64 ][ U | S | F ]
-* \<channels> [ 1 | 2 | 3 | 4 | (?) ]
-
-```cpp
-// Zero matrix
-cv::Mat zeros = cv::Mat::zeros(3, 3, CV_8UC3);
-// Identity matrix
-cv::Mat eye = cv::Mat::eye(3, 3, CV_8UC3);
-// All ones matrix
-cv::Mat ones = cv::Mat::ones(3, 3, CV_8UC3);
-
-// Inverse matrix
-cv::Mat inv = matrix.inv();
-```
