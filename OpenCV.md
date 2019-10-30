@@ -57,3 +57,13 @@ write to `.vcxproj` file.
     <LocalDebuggerEnvironment>PATH=$(SolutionDir)packages\opencv3.1.redist.1.0\build\native\bin\$(Platform)\v140\$(Configuration);%PATH%;</LocalDebuggerEnvironment>
   </PropertyGroup>
 ```
+
+## Types
+
+### cv::Mat
+
+### cv::Mat_<_Tp>
+
+### cv::Size_<_Tp>
+
+### cv::Vec<_Tp, cn>
