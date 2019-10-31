@@ -64,6 +64,8 @@ write to `.vcxproj` file.
 
 ### cv::Mat_<_Tp>
 
+### cv::Point_<_Tp>
+
 ### cv::Size_<_Tp>
 
 ### cv::Vec<_Tp, cn>
