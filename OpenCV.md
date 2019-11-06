@@ -68,4 +68,6 @@ write to `.vcxproj` file.
 
 ### cv::Size_<_Tp>
 
+### cv::Rect_<_Tp>
+
 ### cv::Vec<_Tp, cn>
