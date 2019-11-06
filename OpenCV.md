@@ -35,6 +35,9 @@
 
 ### Local build
 
+* Set `OPENCV_EXTRA_MODULES_PATH`
+* Check `BUILD_opencv_world`
+
 ### Setup
 
 * Configuration Properties
