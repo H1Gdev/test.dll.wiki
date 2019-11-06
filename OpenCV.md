@@ -23,6 +23,7 @@
 `x86` may not exist...
 
 ### NuGet
+
 * [opencv.win.native](https://www.nuget.org/packages/opencv.win.native/), [opencv.win.native.redist](https://www.nuget.org/packages/opencv.win.native.redist/)
 	* 3.1.0
 	* 3.2.0 (pre-release)
@@ -31,6 +32,8 @@
 	* error at `cv::VideoCapture`
 * [opencv3](https://www.nuget.org/packages/opencv3/), [opencv3.redist](https://www.nuget.org/packages/opencv3.redist/)
 	* 3.0.0
+
+### Local build
 
 ### Setup
 
