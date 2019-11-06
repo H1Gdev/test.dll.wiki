@@ -72,6 +72,8 @@ write to `.vcxproj` file.
 
 ### cv::Point_<_Tp>
 
+### cv::Point3_<_Tp>
+
 ### cv::Size_<_Tp>
 
 ### cv::Rect_<_Tp>
