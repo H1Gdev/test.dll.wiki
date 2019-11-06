@@ -35,7 +35,7 @@
 
 ### Local build
 
-* Set `OPENCV_EXTRA_MODULES_PATH`
+* Set [opencv/opencv_contrib](https://github.com/opencv/opencv_contrib) **modules** directory path to `OPENCV_EXTRA_MODULES_PATH`
 * Check `BUILD_opencv_world`
 
 ### Setup
