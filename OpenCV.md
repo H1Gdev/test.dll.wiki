@@ -70,6 +70,8 @@ write to `.vcxproj` file.
 
 ### cv::Mat_<_Tp>
 
+### cv::Matx<_Tp, m, n>
+
 ### cv::Point_<_Tp>
 
 ### cv::Point3_<_Tp>
@@ -79,3 +81,5 @@ write to `.vcxproj` file.
 ### cv::Rect_<_Tp>
 
 ### cv::Vec<_Tp, cn>
+
+### cv::Complex<_Tp>
