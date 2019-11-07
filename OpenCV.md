@@ -82,4 +82,6 @@ write to `.vcxproj` file.
 
 ### cv::Vec<_Tp, cn>
 
+### cv::Scalar_<_Tp>
+
 ### cv::Complex<_Tp>
