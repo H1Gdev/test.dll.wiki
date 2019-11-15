@@ -72,6 +72,8 @@ write to `.vcxproj` file.
 
 ### cv::Matx<_Tp, m, n>
 
+### cv::MatExpr
+
 ### cv::Point_<_Tp>
 
 ### cv::Point3_<_Tp>
